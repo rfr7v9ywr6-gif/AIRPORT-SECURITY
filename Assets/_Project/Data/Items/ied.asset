@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: ied
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: ied
+  displayName: "\u7206\u767A\u7269\u306E\u7591\u3044\u304C\u3042\u308B\u7269\u54C1"
+  description: "\u6709\u6A5F\u7269\u306E\u584A\u306B\u96FB\u6C60\u3068\u914D\u7DDA\u304C\u3064\u306A\u304C\u3063\u3066\u3044\u308B\u3002"
+  category: 3
+  defaultRule: 2
+  value: 0
+  undeclaredAction: 4
+  declaredAction: 4
+  shapes:
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 14, y: 8}
+    rotation: 0
+    material: 0
+    thickness: 5
+    rounded: 0
+    hollow: 0
+  - type: 2
+    center: {x: -9, y: 2}
+    size: {x: 5, y: 2}
+    rotation: 0
+    material: 2
+    thickness: 1.5
+    rounded: 1
+    hollow: 0
+  - type: 2
+    center: {x: -9, y: -2}
+    size: {x: 5, y: 2}
+    rotation: 0
+    material: 2
+    thickness: 1.5
+    rounded: 1
+    hollow: 0
+  - type: 0
+    center: {x: -4, y: 2.5}
+    size: {x: 8, y: 0.3}
+    rotation: 15
+    material: 2
+    thickness: 0.25
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: -4, y: -2.5}
+    size: {x: 8, y: 0.3}
+    rotation: -15
+    material: 2
+    thickness: 0.25
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: 6, y: 0}
+    size: {x: 4, y: 3}
+    rotation: 0
+    material: 1
+    thickness: 1
+    rounded: 0
+    hollow: 0

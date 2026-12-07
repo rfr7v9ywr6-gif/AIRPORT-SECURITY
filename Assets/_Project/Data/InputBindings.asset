@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db279049d507246b4bbb33b2ec700413, type: 3}
+  m_Name: InputBindings
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.InputBindings
+  forward: <Keyboard>/w
+  back: <Keyboard>/s
+  left: <Keyboard>/a
+  right: <Keyboard>/d
+  look: <Mouse>/delta
+  dash: <Keyboard>/leftShift
+  interact: <Keyboard>/e
+  inspect: <Mouse>/leftButton
+  cancel: <Mouse>/rightButton
+  info: <Keyboard>/tab
+  menu: <Keyboard>/escape

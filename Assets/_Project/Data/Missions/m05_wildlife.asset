@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d91415cc08ed46d6b1d4d4b23cce0a0, type: 3}
+  m_Name: m05_wildlife
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.MissionData
+  id: m05_wildlife
+  title: "\u52D5\u690D\u7269\u306E\u4E0D\u6B63\u6301\u3061\u8FBC\u307F"
+  description: "\u571F\u306E\u4ED8\u3044\u305F\u690D\u7269\u3084\u751F\u304D\u305F\u52D5\u7269\u306A\u3069\u3001\u691C\u75AB\u3084\u4FDD\u8B77\u306E\u5BFE\u8C61\u3068\u306A\u308B\u7269\u306E\u6301\u3061\u8FBC\u307F\u3092\u9632\u304E\u307E\u3059\u3002"
+  tier: 1
+  order: 6
+  repeatable: 0
+  passengerCount: 8
+  timeLimit: 600
+  maxDifficulty: 3
+  maxConcurrent: 4
+  spawnInterval: {x: 15, y: 24}
+  typeWeights:
+  - type: 4
+    weight: 3
+  - type: 6
+    weight: 2
+  - type: 2
+    weight: 2
+  - type: 0
+    weight: 1
+  requiredAccuracy: 0.65
+  maxMissed: 1
+  salary: 4000
+  clearReward: 9000
+  requiredRank: 1
+  prerequisites:
+  - {fileID: 11400000, guid: 2639c2438114046d3ba4322e0f2a495a, type: 2}
+  requiredStaff: 
+  ruleSet: {fileID: 0}
+  airportName: 
+  destinationName: 
+  eventRate: 0.5
+  forcedEvents: 
+  useObjective: 0
+  objectiveCategory: 1
+  objectiveCount: 3
+  isCargo: 0
+  requiredFacility: 

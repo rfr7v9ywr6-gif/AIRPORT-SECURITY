@@ -1,0 +1,249 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ed54826fa9bc47e4a8de85675e8c8aa, type: 3}
+  m_Name: PassengerCatalog
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.PassengerCatalog
+  types:
+  - type: 0
+    label: "\u4E00\u822C\u65C5\u884C\u5BA2"
+    honesty: 0
+    weight: 3
+    walkSpeed: 1.15
+    templates:
+    - {fileID: 11400000, guid: f42a041b042484aa9997267d168cf4c2, type: 2}
+    - {fileID: 11400000, guid: e91271c4790ba4ca7913b7d121c9513a, type: 2}
+    - {fileID: 11400000, guid: d62c0f4ebd28047ae8e89b45a4cdb34a, type: 2}
+    - {fileID: 11400000, guid: f42a041b042484aa9997267d168cf4c2, type: 2}
+    - {fileID: 11400000, guid: b6b96746f518b4e24981132b3a902461, type: 2}
+    - {fileID: 11400000, guid: f177a7db3efea4fa088b256c2dca3b94, type: 2}
+    - {fileID: 11400000, guid: 63a1b823a0fee4bbab7fe0f1f4c6f2e1, type: 2}
+    - {fileID: 11400000, guid: 2236e6c65a56f4252b76e8cc510ab986, type: 2}
+    - {fileID: 11400000, guid: 7d07d504b2cc54b598fd25396d537bc5, type: 2}
+    - {fileID: 11400000, guid: 7d401d942a8754b1890397cc2774e697, type: 2}
+    purposes:
+    - "\u89B3\u5149"
+    - "\u89B3\u5149"
+    - "\u53CB\u4EBA\u3092\u8A2A\u306D\u308B"
+  - type: 1
+    label: "\u30D3\u30B8\u30CD\u30B9\u5BA2"
+    honesty: 0
+    weight: 2
+    walkSpeed: 1.35
+    templates:
+    - {fileID: 11400000, guid: f1689432f1c8a4d329aeb2e161eaa5a7, type: 2}
+    - {fileID: 11400000, guid: f1689432f1c8a4d329aeb2e161eaa5a7, type: 2}
+    - {fileID: 11400000, guid: 342bd62c7d2094bdf8847d1d2cf2de42, type: 2}
+    - {fileID: 11400000, guid: 0a6637869c0344ad28b56157155b015d, type: 2}
+    - {fileID: 11400000, guid: 6df3753c050aa42dd8cb7c1cf34ebb76, type: 2}
+    purposes:
+    - "\u51FA\u5F35"
+    - "\u4F1A\u8B70\u3078\u306E\u51FA\u5E2D"
+    - "\u5546\u8AC7"
+  - type: 2
+    label: "\u5BB6\u65CF\u9023\u308C"
+    honesty: 0
+    weight: 2
+    walkSpeed: 1
+    templates:
+    - {fileID: 11400000, guid: d62c0f4ebd28047ae8e89b45a4cdb34a, type: 2}
+    - {fileID: 11400000, guid: f42a041b042484aa9997267d168cf4c2, type: 2}
+    - {fileID: 11400000, guid: e91271c4790ba4ca7913b7d121c9513a, type: 2}
+    - {fileID: 11400000, guid: 0e9e8eb72a03d49878e184fa6f9da548, type: 2}
+    - {fileID: 11400000, guid: 856eca7b9a8394ec8b919712eed3bfe5, type: 2}
+    purposes:
+    - "\u5BB6\u65CF\u65C5\u884C"
+    - "\u5E30\u7701"
+    - "\u89AA\u65CF\u3092\u8A2A\u306D\u308B"
+  - type: 3
+    label: "\u6025\u3044\u3067\u3044\u308B\u4E57\u5BA2"
+    honesty: 0
+    weight: 1.2
+    walkSpeed: 1.75
+    templates:
+    - {fileID: 11400000, guid: f1689432f1c8a4d329aeb2e161eaa5a7, type: 2}
+    - {fileID: 11400000, guid: f42a041b042484aa9997267d168cf4c2, type: 2}
+    - {fileID: 11400000, guid: a740c45804ff94006b3d018ee71c8a2c, type: 2}
+    - {fileID: 11400000, guid: dd181c99c641f4dfd912645e2490a356, type: 2}
+    purposes:
+    - "\u4E57\u308A\u7D99\u304E"
+    - "\u51FA\u5F35"
+    - "\u5E30\u56FD"
+  - type: 4
+    label: "\u30EB\u30FC\u30EB\u3092\u77E5\u3089\u306A\u3044\u4E57\u5BA2"
+    honesty: 1
+    weight: 1.5
+    walkSpeed: 1.1
+    templates:
+    - {fileID: 11400000, guid: b6b96746f518b4e24981132b3a902461, type: 2}
+    - {fileID: 11400000, guid: f177a7db3efea4fa088b256c2dca3b94, type: 2}
+    - {fileID: 11400000, guid: fa602887922684848b8d917b0738f720, type: 2}
+    - {fileID: 11400000, guid: ae64ae762942a42f5940ebed0dd66f02, type: 2}
+    - {fileID: 11400000, guid: 016ce280612854c78a28522a24963212, type: 2}
+    - {fileID: 11400000, guid: a740c45804ff94006b3d018ee71c8a2c, type: 2}
+    - {fileID: 11400000, guid: dd181c99c641f4dfd912645e2490a356, type: 2}
+    - {fileID: 11400000, guid: 899d89a09e50645f8b5a4fedd74f3c3e, type: 2}
+    - {fileID: 11400000, guid: 6a2c047287a4d4e969869551156ceb60, type: 2}
+    - {fileID: 11400000, guid: 0e9e8eb72a03d49878e184fa6f9da548, type: 2}
+    - {fileID: 11400000, guid: 63a1b823a0fee4bbab7fe0f1f4c6f2e1, type: 2}
+    - {fileID: 11400000, guid: 2236e6c65a56f4252b76e8cc510ab986, type: 2}
+    - {fileID: 11400000, guid: 856eca7b9a8394ec8b919712eed3bfe5, type: 2}
+    - {fileID: 11400000, guid: 475be92e36fb34eee813250e7544569d, type: 2}
+    - {fileID: 11400000, guid: 38f41f95512e7420db3e48a907803702, type: 2}
+    - {fileID: 11400000, guid: 7d07d504b2cc54b598fd25396d537bc5, type: 2}
+    purposes:
+    - "\u89B3\u5149"
+    - "\u7559\u5B66"
+    - "\u53CB\u4EBA\u3092\u8A2A\u306D\u308B"
+  - type: 5
+    label: "\u7533\u544A\u3092\u9593\u9055\u3048\u305F\u4E57\u5BA2"
+    honesty: 2
+    weight: 1
+    walkSpeed: 1.2
+    templates:
+    - {fileID: 11400000, guid: 0a6637869c0344ad28b56157155b015d, type: 2}
+    - {fileID: 11400000, guid: 6df3753c050aa42dd8cb7c1cf34ebb76, type: 2}
+    - {fileID: 11400000, guid: b6b96746f518b4e24981132b3a902461, type: 2}
+    - {fileID: 11400000, guid: fa602887922684848b8d917b0738f720, type: 2}
+    - {fileID: 11400000, guid: 3ed739ef3f3b549e0af79916c78f5b7a, type: 2}
+    - {fileID: 11400000, guid: a558a5dda14ce438daf971ae9f8d75d3, type: 2}
+    - {fileID: 11400000, guid: 2236e6c65a56f4252b76e8cc510ab986, type: 2}
+    - {fileID: 11400000, guid: 8d71fe06369394c88b466da89134efec, type: 2}
+    - {fileID: 11400000, guid: ae05159494cf44cecaf3ac0d635ce372, type: 2}
+    purposes:
+    - "\u5E30\u56FD"
+    - "\u51FA\u5F35"
+    - "\u89B3\u5149"
+  - type: 6
+    label: "\u9055\u53CD\u54C1\u3092\u6301\u3061\u8FBC\u3082\u3046\u3068\u3059\u308B\u4E57\u5BA2"
+    honesty: 3
+    weight: 1
+    walkSpeed: 1.2
+    templates:
+    - {fileID: 11400000, guid: 2d215b504e87f4e44be24567b91f70c4, type: 2}
+    - {fileID: 11400000, guid: 7cab9774b8cf64f86890b4fe6ad07849, type: 2}
+    - {fileID: 11400000, guid: 4addc3345cfb148159c5543ac70007ac, type: 2}
+    - {fileID: 11400000, guid: ddad2a71c9e17447b9a71a1f639789d3, type: 2}
+    - {fileID: 11400000, guid: 156fda198634b446b9e8583634f48c77, type: 2}
+    - {fileID: 11400000, guid: e16eeddc74b114508877ac11e06da618, type: 2}
+    - {fileID: 11400000, guid: 3ed739ef3f3b549e0af79916c78f5b7a, type: 2}
+    - {fileID: 11400000, guid: 32eca548059c647aba5787a915b6c7db, type: 2}
+    - {fileID: 11400000, guid: a220d4aefe67f4f45bd761187495addd, type: 2}
+    - {fileID: 11400000, guid: 0a6637869c0344ad28b56157155b015d, type: 2}
+    - {fileID: 11400000, guid: ca4221e9abeb443c9be5a8283b9e4084, type: 2}
+    - {fileID: 11400000, guid: f78e1d55b2c074180aed37085adc18b3, type: 2}
+    purposes:
+    - "\u89B3\u5149"
+    - "\u51FA\u5F35"
+    - "\u53CB\u4EBA\u3092\u8A2A\u306D\u308B"
+  - type: 7
+    label: "\u7559\u5B66\u751F"
+    honesty: 0
+    weight: 1.2
+    walkSpeed: 1.25
+    templates:
+    - {fileID: 11400000, guid: 342bd62c7d2094bdf8847d1d2cf2de42, type: 2}
+    - {fileID: 11400000, guid: 7d401d942a8754b1890397cc2774e697, type: 2}
+    - {fileID: 11400000, guid: 7d07d504b2cc54b598fd25396d537bc5, type: 2}
+    - {fileID: 11400000, guid: ae05159494cf44cecaf3ac0d635ce372, type: 2}
+    - {fileID: 11400000, guid: 6a2c047287a4d4e969869551156ceb60, type: 2}
+    purposes:
+    - "\u7559\u5B66"
+    - "\u8A9E\u5B66\u7814\u4FEE"
+    - "\u7814\u7A76\u306E\u305F\u3081\u306E\u6E21\u822A"
+  - type: 8
+    label: "\u904B\u3073\u5C4B\uFF08\u4F9D\u983C\u3055\u308C\u3066\u904B\u3076\u4E57\u5BA2\uFF09"
+    honesty: 3
+    weight: 0.8
+    walkSpeed: 1.2
+    templates:
+    - {fileID: 11400000, guid: ca4221e9abeb443c9be5a8283b9e4084, type: 2}
+    - {fileID: 11400000, guid: 8d71fe06369394c88b466da89134efec, type: 2}
+    - {fileID: 11400000, guid: 0a6637869c0344ad28b56157155b015d, type: 2}
+    - {fileID: 11400000, guid: 3ed739ef3f3b549e0af79916c78f5b7a, type: 2}
+    - {fileID: 11400000, guid: 2d215b504e87f4e44be24567b91f70c4, type: 2}
+    - {fileID: 11400000, guid: ae05159494cf44cecaf3ac0d635ce372, type: 2}
+    purposes:
+    - "\u89B3\u5149"
+    - "\u51FA\u5F35"
+    - "\u77E5\u4EBA\u3092\u8A2A\u306D\u308B"
+  names:
+  - "\u4F50\u85E4 \u5065"
+  - "\u9234\u6728 \u7F8E\u54B2"
+  - "\u9AD8\u6A4B \u5927\u8F14"
+  - "\u7530\u4E2D \u7D50\u8863"
+  - "\u4F0A\u85E4 \u7FD4"
+  - "\u6E21\u8FBA \u3055\u304F\u3089"
+  - "\u5C71\u672C \u62D3\u6D77"
+  - "\u4E2D\u6751 \u8475"
+  - John Smith
+  - Emily Johnson
+  - Michael Brown
+  - Sophie Martin
+  - Lucas Dubois
+  - Anna Schmidt
+  - "Lukas M\xFCller"
+  - Olivia Wilson
+  - Liam Taylor
+  - Chen Wei
+  - Li Na
+  - Kim Minjun
+  - Park Jiyeon
+  - Nguyen Van An
+  - Maria Garcia
+  - Carlos Silva
+  - Priya Sharma
+  - Arjun Patel
+  - Fatima Khan
+  - Ahmed Hassan
+  - Isabella Rossi
+  - Noah Anderson
+  origins:
+  - "\u30ED\u30F3\u30C9\u30F3\uFF08\u30A4\u30AE\u30EA\u30B9\uFF09"
+  - "\u30D1\u30EA\uFF08\u30D5\u30E9\u30F3\u30B9\uFF09"
+  - "\u30D5\u30E9\u30F3\u30AF\u30D5\u30EB\u30C8\uFF08\u30C9\u30A4\u30C4\uFF09"
+  - "\u30CB\u30E5\u30FC\u30E8\u30FC\u30AF\uFF08\u30A2\u30E1\u30EA\u30AB\uFF09"
+  - "\u30ED\u30B5\u30F3\u30BC\u30EB\u30B9\uFF08\u30A2\u30E1\u30EA\u30AB\uFF09"
+  - "\u30B7\u30C9\u30CB\u30FC\uFF08\u30AA\u30FC\u30B9\u30C8\u30E9\u30EA\u30A2\uFF09"
+  - "\u30BD\u30A6\u30EB\uFF08\u97D3\u56FD\uFF09"
+  - "\u53F0\u5317\uFF08\u53F0\u6E7E\uFF09"
+  - "\u4E0A\u6D77\uFF08\u4E2D\u56FD\uFF09"
+  - "\u30D0\u30F3\u30B3\u30AF\uFF08\u30BF\u30A4\uFF09"
+  - "\u30B7\u30F3\u30AC\u30DD\u30FC\u30EB"
+  - "\u30DB\u30CE\u30EB\u30EB\uFF08\u30A2\u30E1\u30EA\u30AB\uFF09"
+  - "\u30DE\u30CB\u30E9\uFF08\u30D5\u30A3\u30EA\u30D4\u30F3\uFF09"
+  - "\u30CF\u30CE\u30A4\uFF08\u30D9\u30C8\u30CA\u30E0\uFF09"
+  - "\u30C9\u30D0\u30A4\uFF08UAE\uFF09"
+  - "\u30B5\u30F3\u30D1\u30A6\u30ED\uFF08\u30D6\u30E9\u30B8\u30EB\uFF09"
+  destination: "\u65E5\u672C\uFF08\u6771\u4EAC\uFF09"
+  metalOnBodyChance: 0.12
+  skins:
+  - {fileID: 2100000, guid: 67138190698354c288e0749a85617fdc, type: 2}
+  - {fileID: 2100000, guid: 60fcaa1d5b3ac41e385616565f4e57bd, type: 2}
+  - {fileID: 2100000, guid: 38314460c284c429197991558cf1a0e8, type: 2}
+  - {fileID: 2100000, guid: 2590ecb565561434096da753d0c367ef, type: 2}
+  clothes:
+  - {fileID: 2100000, guid: 3441bab41ffe143f0a24cf3fc7bdb3a9, type: 2}
+  - {fileID: 2100000, guid: fc3dd9e25640a4797800410362fe1fa6, type: 2}
+  - {fileID: 2100000, guid: 150bf18283f604545bd49ddfa8a9a71a, type: 2}
+  - {fileID: 2100000, guid: 9a5411d1977924f50b6c518163fc7b33, type: 2}
+  - {fileID: 2100000, guid: 1f92f4553ef4644db8c01a1cc9134f43, type: 2}
+  - {fileID: 2100000, guid: e6246ace7df9a4c529a4ffc69fb6bbc9, type: 2}
+  - {fileID: 2100000, guid: f8523d9120d0f42aaad2262c4abd55f2, type: 2}
+  - {fileID: 2100000, guid: 735f56ee7ac874c21bb8f103adcb2678, type: 2}
+  - {fileID: 2100000, guid: 17251aa3b0a114dbf962f6bf065521e8, type: 2}
+  - {fileID: 2100000, guid: 88fe4cdd6ca144b9eb250447fa4d1376, type: 2}
+  hair:
+  - {fileID: 2100000, guid: 9d459c9d5681f4bb286be6a40bcf9b7b, type: 2}
+  - {fileID: 2100000, guid: f3b6e1ade333643bdad0dd121be7496f, type: 2}
+  - {fileID: 2100000, guid: 3fc2523aef84a4a67adc296ae197475f, type: 2}
+  - {fileID: 2100000, guid: 2897d78c78e08457e9d262aee338e139, type: 2}
+  shoes: {fileID: 2100000, guid: 63fc7d6950e0944398901cda04c67a5d, type: 2}

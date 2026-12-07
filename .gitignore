@@ -1,0 +1,70 @@
+# ===== Unity（自動生成されるフォルダ・ファイル） =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/Plugins/Editor/JetBrains*
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# 自動テストが一時的に作るシーン
+/Assets/InitTestScene*.unity
+/Assets/InitTestScene*.unity.meta
+
+# ===== IDE・エディタ =====
+.vscode/
+.idea/
+.vs/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ===== OS =====
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# ===== 秘密情報（念のため） =====
+.env
+*.keystore
+*.jks
+*.p12
+*.pem
+
+# ===== 再配布できない素材（Fab Standard License） =====
+# Fab Standard License の素材は、素材ファイルそのものの再配布が禁止されているため、公開リポジトリに含めない。
+# 使う場合は Fab から各自ダウンロードして同じ場所に置き、GraphicsAssetSetup を実行する
+# （一覧：Assets/Graphics/Documentation/LICENSES.md）。CC-BY / CC0 の素材は作者表記つきで含めている。
+/Assets/Graphics/Furniture/WaitingChair/
+/Assets/Graphics/Furniture/WaitingChair.meta
+/Assets/Graphics/Furniture/ExecutiveChair/
+/Assets/Graphics/Furniture/ExecutiveChair.meta
+/Assets/Graphics/Props/Keyboard/
+/Assets/Graphics/Props/Keyboard.meta
+/Assets/Graphics/Props/TrashCan/
+/Assets/Graphics/Props/TrashCan.meta
+/Assets/Graphics/Textures/Generated/WaitingChair_*
+/Assets/Graphics/Textures/Generated/TrashCan_Street_*

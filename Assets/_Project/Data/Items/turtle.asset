@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: turtle
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: turtle
+  displayName: "\u751F\u304D\u305F\u52D5\u7269\uFF08\u30AB\u30E1\uFF09"
+  description: "\u5BB9\u5668\u306B\u5165\u3063\u305F\u751F\u304D\u305F\u30AB\u30E1\u3002\u7532\u7F85\u3068\u9AA8\u304C\u5199\u308B\u3002"
+  category: 1
+  defaultRule: 2
+  value: 30000
+  undeclaredAction: 3
+  declaredAction: 3
+  shapes:
+  - type: 1
+    center: {x: 0, y: 0}
+    size: {x: 12, y: 9}
+    rotation: 0
+    material: 0
+    thickness: 4
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: 0, y: 0}
+    size: {x: 10, y: 7.5}
+    rotation: 0
+    material: 1
+    thickness: 1.5
+    rounded: 1
+    hollow: 0.55
+  - type: 2
+    center: {x: 6.5, y: 0}
+    size: {x: 3, y: 2}
+    rotation: 0
+    material: 1
+    thickness: 1
+    rounded: 1
+    hollow: 0
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 16, y: 13}
+    rotation: 0
+    material: 0
+    thickness: 0.5
+    rounded: 0
+    hollow: 0.9

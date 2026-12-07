@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: counterfeit
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: counterfeit
+  displayName: "\u507D\u30D6\u30E9\u30F3\u30C9\u54C1\u306E\u30D0\u30C3\u30B0"
+  description: "\u6709\u540D\u30D6\u30E9\u30F3\u30C9\u3092\u6A21\u3057\u305F\u507D\u7269\u3002\u91D1\u5177\u304C\u5199\u308B\u3002"
+  category: 2
+  defaultRule: 2
+  value: 300000
+  undeclaredAction: 2
+  declaredAction: 2
+  shapes:
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 28, y: 20}
+    rotation: 0
+    material: 0
+    thickness: 1.5
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: 0, y: 6}
+    size: {x: 3, y: 2}
+    rotation: 0
+    material: 2
+    thickness: 1
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: 0, y: 9}
+    size: {x: 20, y: 0.6}
+    rotation: 0
+    material: 2
+    thickness: 0.5
+    rounded: 0
+    hollow: 0

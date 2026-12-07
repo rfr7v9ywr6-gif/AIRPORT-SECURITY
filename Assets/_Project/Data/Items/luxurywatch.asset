@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: luxurywatch
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: luxurywatch
+  displayName: "\u9AD8\u7D1A\u8155\u6642\u8A08\uFF08\u672A\u7533\u544A\uFF09"
+  description: "\u7BB1\u5165\u308A\u306E\u9AD8\u7D1A\u8155\u6642\u8A08\u304C3\u672C\u3002"
+  category: 2
+  defaultRule: 1
+  value: 3000000
+  undeclaredAction: 0
+  declaredAction: 0
+  shapes:
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 14, y: 10}
+    rotation: 0
+    material: 0
+    thickness: 3
+    rounded: 0
+    hollow: 0
+  - type: 1
+    center: {x: -4, y: 0}
+    size: {x: 4, y: 4}
+    rotation: 0
+    material: 2
+    thickness: 1.2
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: 0, y: 0}
+    size: {x: 4, y: 4}
+    rotation: 0
+    material: 2
+    thickness: 1.2
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: 4, y: 0}
+    size: {x: 4, y: 4}
+    rotation: 0
+    material: 2
+    thickness: 1.2
+    rounded: 1
+    hollow: 0
+  brand: 
+  labelText: 
+  weight: 450
+  container: 0

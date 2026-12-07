@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: seeds
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: seeds
+  displayName: "\u7A2E\u5B50\uFF08\u888B\uFF09"
+  description: "\u5C0F\u3055\u306A\u888B\u306B\u5165\u3063\u305F\u690D\u7269\u306E\u7A2E\u3002"
+  category: 1
+  defaultRule: 1
+  value: 300
+  undeclaredAction: 0
+  declaredAction: 0
+  shapes:
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 10, y: 7}
+    rotation: 0
+    material: 0
+    thickness: 0.3
+    rounded: 0
+    hollow: 0
+  - type: 1
+    center: {x: -3, y: -2}
+    size: {x: 0.7, y: 0.5}
+    rotation: 0
+    material: 0
+    thickness: 0.6
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: -1, y: 1}
+    size: {x: 0.7, y: 0.5}
+    rotation: 0
+    material: 0
+    thickness: 0.6
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: 1, y: -1}
+    size: {x: 0.7, y: 0.5}
+    rotation: 0
+    material: 0
+    thickness: 0.6
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: 2.5, y: 2}
+    size: {x: 0.7, y: 0.5}
+    rotation: 0
+    material: 0
+    thickness: 0.6
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: 3.5, y: -2.5}
+    size: {x: 0.7, y: 0.5}
+    rotation: 0
+    material: 0
+    thickness: 0.6
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: -2, y: 2.5}
+    size: {x: 0.7, y: 0.5}
+    rotation: 0
+    material: 0
+    thickness: 0.6
+    rounded: 1
+    hollow: 0
+  brand: 
+  labelText: 
+  weight: 30
+  container: 0

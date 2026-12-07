@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dcbf3ff7c265449784c37a71e29ee08, type: 3}
+  m_Name: JudgmentConfig
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.JudgmentConfig
+  correctPass: 50
+  correctViolation: 120
+  secondaryFoundBonus: 30
+  missedViolation: -300
+  wrongfulStop: -150
+  tooLenient: -150
+  tooStrict: -60
+  unnecessarySecondary: -20
+  notInspected: -30
+  openDuration: 2.5

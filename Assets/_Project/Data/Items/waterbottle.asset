@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: waterbottle
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: waterbottle
+  displayName: "\u6C34\u7B52\uFF08\u91D1\u5C5E\u88FD\uFF09"
+  description: "\u4E2D\u306B\u98F2\u307F\u7269\u304C\u5165\u3063\u3066\u3044\u308B\u3002"
+  category: 0
+  defaultRule: 0
+  value: 3000
+  undeclaredAction: 0
+  declaredAction: 0
+  shapes:
+  - type: 2
+    center: {x: 0, y: 0}
+    size: {x: 24, y: 7}
+    rotation: 0
+    material: 2
+    thickness: 0.25
+    rounded: 0
+    hollow: 0
+  - type: 2
+    center: {x: 0, y: 0}
+    size: {x: 22, y: 6}
+    rotation: 0
+    material: 0
+    thickness: 4
+    rounded: 1
+    hollow: 0
+  brand: TRAIL
+  labelText: "\u30B9\u30C6\u30F3\u30EC\u30B9\u6C34\u7B52\n500mL"
+  weight: 640
+  container: 1

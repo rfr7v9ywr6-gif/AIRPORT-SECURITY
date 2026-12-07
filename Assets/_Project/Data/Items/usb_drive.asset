@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: usb_drive
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: usb_drive
+  displayName: "USB\u30E1\u30E2\u30EA"
+  description: "\u5C0F\u578B\u306E\u8A18\u61B6\u88C5\u7F6E\u3002\u57FA\u677F\u3068\u7AEF\u5B50\u304C\u5199\u308B\u3002"
+  category: 0
+  defaultRule: 0
+  value: 3000
+  undeclaredAction: 0
+  declaredAction: 0
+  shapes:
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 5, y: 2}
+    rotation: 0
+    material: 1
+    thickness: 0.8
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: 2.2, y: 0}
+    size: {x: 1.2, y: 1.4}
+    rotation: 0
+    material: 2
+    thickness: 0.5
+    rounded: 0
+    hollow: 0
+  brand: 
+  labelText: 
+  weight: 15
+  container: 0

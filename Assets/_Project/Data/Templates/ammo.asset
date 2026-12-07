@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 040ba2b2c63384ab09fdf53604797dd3, type: 3}
+  m_Name: ammo
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.BaggageTemplate
+  id: ammo
+  title: "\u5F3E\u85AC"
+  bagType: 3
+  declaration: "\u30B9\u30DD\u30FC\u30C4\u7528\u54C1"
+  requiredItems:
+  - {fileID: 11400000, guid: 8833770ddefd84843ba64a5f07679558, type: 2}
+  fillerPool:
+  - {fileID: 11400000, guid: 9aa14011c6bfb440ca4e8511df3f6652, type: 2}
+  - {fileID: 11400000, guid: 9aa14011c6bfb440ca4e8511df3f6652, type: 2}
+  - {fileID: 11400000, guid: ae9e095db90224042a168ed2b42f1fe9, type: 2}
+  - {fileID: 11400000, guid: b71cac919c9fe445ab3b2bb3561c22cb, type: 2}
+  - {fileID: 11400000, guid: 41940b677bee7496b90005f5f03eb578, type: 2}
+  - {fileID: 11400000, guid: cd375de6380074dcab200b5134faf540, type: 2}
+  - {fileID: 11400000, guid: d1a2cdda6089d496caa1059bde390fb5, type: 2}
+  - {fileID: 11400000, guid: baee0b055b9104370be849ca896685b8, type: 2}
+  - {fileID: 11400000, guid: 15027e8557ddc452ea757617e1aad643, type: 2}
+  - {fileID: 11400000, guid: 869633ceecaab48fa995a6bad915aa76, type: 2}
+  - {fileID: 11400000, guid: 3c2f735f6bdfd428b9eba700e8e4cb7c, type: 2}
+  - {fileID: 11400000, guid: 8094db49b4c1e4180916f6b6279273a3, type: 2}
+  - {fileID: 11400000, guid: 5f9776061f41549a081b244e1ce9de1d, type: 2}
+  - {fileID: 11400000, guid: 7c3702517b86248eb8223b68e55d070c, type: 2}
+  - {fileID: 11400000, guid: 14da9c7a1417e4bf7b94036dd904b426, type: 2}
+  fillerCount: {x: 3, y: 5}
+  difficulty: 4
+  weight: 0.4
+  feature: 

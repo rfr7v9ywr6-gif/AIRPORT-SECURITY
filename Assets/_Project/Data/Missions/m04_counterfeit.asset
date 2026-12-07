@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d91415cc08ed46d6b1d4d4b23cce0a0, type: 3}
+  m_Name: m04_counterfeit
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.MissionData
+  id: m04_counterfeit
+  title: "\u507D\u30D6\u30E9\u30F3\u30C9\u54C1\u3068\u672A\u7533\u544A\u54C1"
+  description: "\u507D\u30D6\u30E9\u30F3\u30C9\u54C1\u3084\u672A\u7533\u544A\u306E\u9AD8\u984D\u54C1\u306E\u6301\u3061\u8FBC\u307F\u304C\u5831\u544A\u3055\u308C\u3066\u3044\u307E\u3059\u3002X\u7DDA\u753B\u50CF\u306E\u91D1\u5177\u3084\u672D\u675F\u306E\u5F62\u306B\u6CE8\u610F\u3057\u307E\u3057\u3087\u3046\u3002"
+  tier: 1
+  order: 5
+  repeatable: 0
+  passengerCount: 8
+  timeLimit: 600
+  maxDifficulty: 3
+  maxConcurrent: 4
+  spawnInterval: {x: 15, y: 24}
+  typeWeights:
+  - type: 6
+    weight: 2
+  - type: 5
+    weight: 2
+  - type: 1
+    weight: 2
+  - type: 0
+    weight: 2
+  requiredAccuracy: 0.65
+  maxMissed: 1
+  salary: 4000
+  clearReward: 9000
+  requiredRank: 1
+  prerequisites:
+  - {fileID: 11400000, guid: 2639c2438114046d3ba4322e0f2a495a, type: 2}
+  - {fileID: 11400000, guid: 3cd6559e563794295b8a24e8ec4bacb1, type: 2}
+  requiredStaff: 
+  ruleSet: {fileID: 0}
+  airportName: 
+  destinationName: 
+  eventRate: 0.5
+  forcedEvents: 
+  useObjective: 0
+  objectiveCategory: 1
+  objectiveCount: 3
+  isCargo: 0
+  requiredFacility: 

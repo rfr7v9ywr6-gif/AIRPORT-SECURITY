@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 040ba2b2c63384ab09fdf53604797dd3, type: 3}
+  m_Name: lighter
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.BaggageTemplate
+  id: lighter
+  title: "\u5F15\u706B\u6027\u306E\u6DB2\u4F53"
+  bagType: 1
+  declaration: "\u5316\u7CA7\u54C1\u30FB\u6D17\u9762\u7528\u5177"
+  requiredItems:
+  - {fileID: 11400000, guid: 0490df0af3002499097c7390eeb79b19, type: 2}
+  fillerPool:
+  - {fileID: 11400000, guid: d1a2cdda6089d496caa1059bde390fb5, type: 2}
+  - {fileID: 11400000, guid: cd375de6380074dcab200b5134faf540, type: 2}
+  - {fileID: 11400000, guid: 3c2f735f6bdfd428b9eba700e8e4cb7c, type: 2}
+  fillerCount: {x: 2, y: 4}
+  difficulty: 2
+  weight: 0.6
+  feature: 

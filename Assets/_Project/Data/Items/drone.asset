@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: drone
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: drone
+  displayName: "\u5C0F\u578B\u30C9\u30ED\u30FC\u30F3"
+  description: "\u96FB\u6C60\u30FB\u30E2\u30FC\u30BF\u30FC\u30FB\u914D\u7DDA\u304C\u5199\u308B\u3002\u7206\u767A\u7269\u3068\u898B\u9593\u9055\u3048\u3084\u3059\u3044\u304C\u3001\u554F\u984C\u306E\u306A\u3044\u96FB\u5B50\u6A5F\u5668\u3002"
+  category: 0
+  defaultRule: 0
+  value: 60000
+  undeclaredAction: 0
+  declaredAction: 0
+  shapes:
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 16, y: 10}
+    rotation: 0
+    material: 0
+    thickness: 2.5
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: -10, y: 0}
+    size: {x: 12, y: 1.2}
+    rotation: 30
+    material: 0
+    thickness: 1
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: 10, y: 0}
+    size: {x: 12, y: 1.2}
+    rotation: -30
+    material: 0
+    thickness: 1
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 9, y: 4}
+    rotation: 0
+    material: 2
+    thickness: 1.4
+    rounded: 0
+    hollow: 0
+  - type: 1
+    center: {x: -14, y: 5}
+    size: {x: 3, y: 3}
+    rotation: 0
+    material: 2
+    thickness: 1.5
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: 14, y: 5}
+    size: {x: 3, y: 3}
+    rotation: 0
+    material: 2
+    thickness: 1.5
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: -14, y: -5}
+    size: {x: 3, y: 3}
+    rotation: 0
+    material: 2
+    thickness: 1.5
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: 14, y: -5}
+    size: {x: 3, y: 3}
+    rotation: 0
+    material: 2
+    thickness: 1.5
+    rounded: 1
+    hollow: 0
+  - type: 0
+    center: {x: 5, y: 2}
+    size: {x: 7, y: 0.3}
+    rotation: 20
+    material: 2
+    thickness: 0.25
+    rounded: 0
+    hollow: 0

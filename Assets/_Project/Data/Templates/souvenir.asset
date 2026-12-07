@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 040ba2b2c63384ab09fdf53604797dd3, type: 3}
+  m_Name: souvenir
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.BaggageTemplate
+  id: souvenir
+  title: "\u304A\u571F\u7523\u306E\u7BB1"
+  bagType: 4
+  declaration: "\u304A\u571F\u7523\uFF08\u9676\u5668\u30FB\u304A\u83D3\u5B50\uFF09"
+  requiredItems:
+  - {fileID: 11400000, guid: 42eb14addb8d9465c9902f83e6e097d5, type: 2}
+  - {fileID: 11400000, guid: 8094db49b4c1e4180916f6b6279273a3, type: 2}
+  fillerPool:
+  - {fileID: 11400000, guid: 8094db49b4c1e4180916f6b6279273a3, type: 2}
+  - {fileID: 11400000, guid: 42eb14addb8d9465c9902f83e6e097d5, type: 2}
+  fillerCount: {x: 0, y: 2}
+  difficulty: 1
+  weight: 2
+  feature: 

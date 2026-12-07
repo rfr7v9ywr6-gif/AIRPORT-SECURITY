@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d91415cc08ed46d6b1d4d4b23cce0a0, type: 3}
+  m_Name: s5_3
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.MissionData
+  id: s5_3
+  title: "\u7B2C5\u7AE0\u3000\u6700\u7D42\u4F5C\u6226"
+  description: "OPERATION: BLACK NETWORK\u3002SK702\u4FBF\u3067\u7D44\u7E54\u306E\u95A2\u4FC2\u8005\u304C\u5230\u7740\u3057\u307E\u3059\u3002\u901A\u5E38\u306E\u691C\u67FB\u3092\u88C5\u3044\u3001\u5BFE\u8C61\u3092\u7279\u5B9A\u3057\u3066\u78BA\u4FDD\u3057\u3066\u304F\u3060\u3055\u3044\u3002\u7121\u95A2\u4FC2\u306A\u4E57\u5BA2\u3092\u6B62\u3081\u306A\u3044\u3053\u3068\u3082\u4F5C\u6226\u306E\u4E00\u90E8\u3067\u3059\u3002"
+  tier: 4
+  order: 114
+  repeatable: 0
+  passengerCount: 14
+  timeLimit: 0
+  maxDifficulty: 5
+  maxConcurrent: 5
+  spawnInterval: {x: 14, y: 22}
+  typeWeights:
+  - type: 0
+    weight: 3
+  - type: 1
+    weight: 2
+  - type: 2
+    weight: 2
+  - type: 4
+    weight: 1.5
+  - type: 5
+    weight: 1
+  - type: 7
+    weight: 1
+  - type: 3
+    weight: 0.8
+  - type: 6
+    weight: 1.35
+  - type: 8
+    weight: 0.5
+  requiredAccuracy: 0.6
+  maxMissed: 2
+  salary: 8600
+  clearReward: 18000
+  requiredRank: 0
+  prerequisites: []
+  requiredStaff: 
+  ruleSet: {fileID: 0}
+  airportName: 
+  destinationName: 
+  eventRate: 0
+  forcedEvents: 
+  useObjective: 0
+  objectiveCategory: 1
+  objectiveCount: 3
+  isCargo: 0
+  requiredFacility: 
+  storyChapter: 5
+  storyIndex: 14

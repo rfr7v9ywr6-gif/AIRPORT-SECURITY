@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: cosmetics
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: cosmetics
+  displayName: "\u5316\u7CA7\u54C1\uFF08\u30DC\u30C8\u30EB\uFF09"
+  description: "\u30AC\u30E9\u30B9\u74F6\u306B\u5165\u3063\u305F\u5316\u7CA7\u6C34\u3002"
+  category: 0
+  defaultRule: 0
+  value: 4000
+  undeclaredAction: 0
+  declaredAction: 0
+  shapes:
+  - type: 1
+    center: {x: 0, y: 0}
+    size: {x: 6, y: 14}
+    rotation: 0
+    material: 1
+    thickness: 4
+    rounded: 1
+    hollow: 0
+  - type: 1
+    center: {x: 0, y: -1}
+    size: {x: 5, y: 11}
+    rotation: 0
+    material: 0
+    thickness: 3
+    rounded: 1
+    hollow: 0
+  - type: 0
+    center: {x: 0, y: 8}
+    size: {x: 4, y: 3}
+    rotation: 0
+    material: 0
+    thickness: 2
+    rounded: 0
+    hollow: 0
+  brand: "LUMI\xC8RE"
+  labelText: "\u5316\u7CA7\u6C34\n150mL"
+  weight: 260
+  container: 1

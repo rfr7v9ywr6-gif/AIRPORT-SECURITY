@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6516191f8d5764187a898236019eda60, type: 3}
+  m_Name: ProgressConfig
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ProgressConfig
+  ranks:
+  - name: "\u7814\u4FEE\u751F"
+    requiredEvaluation: 0
+    promotionReward: 0
+  - name: "\u691C\u67FB\u54E1"
+    requiredEvaluation: 500
+    promotionReward: 5000
+  - name: "\u4E3B\u4EFB\u691C\u67FB\u54E1"
+    requiredEvaluation: 1800
+    promotionReward: 10000
+  - name: "\u691C\u67FB\u5B98"
+    requiredEvaluation: 4000
+    promotionReward: 20000
+  - name: "\u4FDD\u5B89\u8CAC\u4EFB\u8005"
+    requiredEvaluation: 8000
+    promotionReward: 40000
+  missions:
+  - {fileID: 11400000, guid: e8910e79cf56f4d21b74e66b5cecb12e, type: 2}
+  - {fileID: 11400000, guid: 2639c2438114046d3ba4322e0f2a495a, type: 2}
+  - {fileID: 11400000, guid: 3cd6559e563794295b8a24e8ec4bacb1, type: 2}
+  - {fileID: 11400000, guid: bfae44205ab06436684a4e809626a4c5, type: 2}
+  - {fileID: 11400000, guid: 2dd283fb0cccb4e0a94cd5405e1bee70, type: 2}
+  - {fileID: 11400000, guid: bd07dd201fe31468cb158aeee868ef2d, type: 2}
+  - {fileID: 11400000, guid: 981131bab520642deb35b6f1e936b595, type: 2}
+  - {fileID: 11400000, guid: b681704ddd0fe46948531d81124fb0ac, type: 2}
+  - {fileID: 11400000, guid: 9c0f3a3fe62f74789a5727d8b5bc6e33, type: 2}
+  - {fileID: 11400000, guid: f48c8c759f8744ee9b0a44596bf2ac5f, type: 2}
+  - {fileID: 11400000, guid: f91947a561a534d3a9617594f8dbf5b2, type: 2}
+  - {fileID: 11400000, guid: d5d33d98ec5164a2a9121a2dfc3e9a15, type: 2}
+  - {fileID: 11400000, guid: e2f14a573e2344db085e7109a244f853, type: 2}
+  - {fileID: 11400000, guid: 28087345eae844d2fb93ad8b5d55b2f3, type: 2}
+  - {fileID: 11400000, guid: 345138f4bc3f8456f91c5e5a1c380b68, type: 2}
+  - {fileID: 11400000, guid: bf6bbb11a0c064eba9b47635b4ac89e9, type: 2}
+  - {fileID: 11400000, guid: a4a173892a51340d98f823af16ec5bce, type: 2}
+  - {fileID: 11400000, guid: a82b1348221df4b0b8d0bd958fe0d2ec, type: 2}
+  - {fileID: 11400000, guid: a73bf6a1d6acb46cbba3d37e7baea29c, type: 2}
+  - {fileID: 11400000, guid: 427625e43aaad496bbe6a652724bde27, type: 2}
+  - {fileID: 11400000, guid: a8cbed1be62ae4d289871ab52b76c907, type: 2}
+  - {fileID: 11400000, guid: 26dcc3fb2c5de4f678bb2df8ceaae9fc, type: 2}
+  - {fileID: 11400000, guid: 3047402139de44ede9f14292f4ccd6c0, type: 2}
+  - {fileID: 11400000, guid: e9a93a885662547fa96b5a4f9c4b9ecc, type: 2}
+  - {fileID: 11400000, guid: b0da658e33674411ab1b553d364ff819, type: 2}
+  - {fileID: 11400000, guid: 32b4336e335024395b267dd281944384, type: 2}
+  - {fileID: 11400000, guid: 1813a6033152b498f82f0003e0b8652d, type: 2}
+  - {fileID: 11400000, guid: c8d2b19fa69c14b6fb574b36b506a7b3, type: 2}
+  - {fileID: 11400000, guid: 8e549a1e639ae45dbae96f1b6185d9cd, type: 2}
+  rewardPerCorrect: 300
+  repeatClearRate: 0.25
+  unhandledPenalty: -100
+  startingMoney: 5000
+  gradeS: 0.95
+  gradeA: 0.85
+  gradeB: 0.7
+  gradeC: 0.5

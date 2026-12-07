@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: lighterfluid
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: lighterfluid
+  displayName: "\u30E9\u30A4\u30BF\u30FC\u7528\u30AA\u30A4\u30EB"
+  description: "\u5F15\u706B\u6027\u306E\u6DB2\u4F53\u3002"
+  category: 3
+  defaultRule: 2
+  value: 500
+  shapes:
+  - type: 1
+    center: {x: 0, y: 0}
+    size: {x: 5, y: 12}
+    rotation: 0
+    material: 2
+    thickness: 0.3
+    rounded: 0
+    hollow: 0
+  - type: 1
+    center: {x: 0, y: 0}
+    size: {x: 4.5, y: 11}
+    rotation: 0
+    material: 0
+    thickness: 4
+    rounded: 1
+    hollow: 0

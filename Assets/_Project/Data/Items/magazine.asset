@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: magazine
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: magazine
+  displayName: "\u96D1\u8A8C"
+  description: "\u65C5\u884C\u96D1\u8A8C\u3002\u7D19\u304C\u8584\u304F\u5747\u4E00\u306B\u5199\u308B\u3002"
+  category: 0
+  defaultRule: 0
+  value: 900
+  undeclaredAction: 0
+  declaredAction: 0
+  shapes:
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 28, y: 21}
+    rotation: 0
+    material: 0
+    thickness: 0.8
+    rounded: 0
+    hollow: 0
+  brand: TRAVEL NOW
+  labelText: "\u65C5\u884C\u96D1\u8A8C\n12\u6708\u53F7"
+  weight: 380
+  container: 1

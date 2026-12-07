@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 040ba2b2c63384ab09fdf53604797dd3, type: 3}
+  m_Name: drone_hobby
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.BaggageTemplate
+  id: drone_hobby
+  title: "\u30C9\u30ED\u30FC\u30F3\uFF08\u554F\u984C\u306A\u3057\uFF09"
+  bagType: 2
+  declaration: "\u64AE\u5F71\u6A5F\u6750\u30FB\u8EAB\u306E\u56DE\u308A\u54C1"
+  requiredItems:
+  - {fileID: 11400000, guid: 26a37ca01cf63428e9dbee7cca24e85c, type: 2}
+  fillerPool:
+  - {fileID: 11400000, guid: baee0b055b9104370be849ca896685b8, type: 2}
+  - {fileID: 11400000, guid: 8094db49b4c1e4180916f6b6279273a3, type: 2}
+  - {fileID: 11400000, guid: 15027e8557ddc452ea757617e1aad643, type: 2}
+  - {fileID: 11400000, guid: 76a0bee1e0a6d4cbcada7eae699ac239, type: 2}
+  - {fileID: 11400000, guid: 5f9776061f41549a081b244e1ce9de1d, type: 2}
+  - {fileID: 11400000, guid: a8b0fa5211f9f4fda8f2402c12c1b95b, type: 2}
+  - {fileID: 11400000, guid: 9aa14011c6bfb440ca4e8511df3f6652, type: 2}
+  fillerCount: {x: 1, y: 3}
+  difficulty: 2
+  weight: 1
+  feature: "\u7206\u767A\u7269\u3068\u898B\u9593\u9055\u3048\u3084\u3059\u3044\u96FB\u5B50\u6A5F\u5668"

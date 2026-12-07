@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: charger
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: charger
+  displayName: "\u5145\u96FB\u5668\u3068\u30B1\u30FC\u30D6\u30EB"
+  description: "\u5DFB\u3044\u305F\u30B1\u30FC\u30D6\u30EB\u3068\u5145\u96FB\u5668\u3002"
+  category: 0
+  defaultRule: 0
+  value: 3000
+  undeclaredAction: 0
+  declaredAction: 0
+  shapes:
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 6, y: 4}
+    rotation: 0
+    material: 0
+    thickness: 2.5
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: 3.5, y: 0.8}
+    size: {x: 1.5, y: 0.4}
+    rotation: 0
+    material: 2
+    thickness: 0.6
+    rounded: 0
+    hollow: 0
+  - type: 0
+    center: {x: 3.5, y: -0.8}
+    size: {x: 1.5, y: 0.4}
+    rotation: 0
+    material: 2
+    thickness: 0.6
+    rounded: 0
+    hollow: 0
+  - type: 1
+    center: {x: 10, y: 0}
+    size: {x: 12, y: 12}
+    rotation: 0
+    material: 2
+    thickness: 0.12
+    rounded: 0
+    hollow: 0.85
+  brand: VOLT
+  labelText: "USB\u5145\u96FB\u5668\u30FB\u30B1\u30FC\u30D6\u30EB"
+  weight: 160
+  container: 0

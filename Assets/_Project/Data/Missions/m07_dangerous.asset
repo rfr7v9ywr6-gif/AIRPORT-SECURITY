@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d91415cc08ed46d6b1d4d4b23cce0a0, type: 3}
+  m_Name: m07_dangerous
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.MissionData
+  id: m07_dangerous
+  title: "\u91CD\u5927\u306A\u5371\u967A\u7269\u3078\u306E\u5BFE\u5FDC"
+  description: "\u9283\u5668\u3084\u7206\u767A\u7269\u306E\u7591\u3044\u304C\u3042\u308B\u7269\u54C1\u3078\u306E\u5BFE\u5FDC\u8A13\u7DF4\u3092\u517C\u306D\u305F\u52E4\u52D9\u3067\u3059\u3002\u5371\u967A\u7269\u306F\u8B66\u5099\u62C5\u5F53\u8005\u3078\u78BA\u5B9F\u306B\u5F15\u304D\u7D99\u304E\u307E\u3057\u3087\u3046\u3002"
+  tier: 2
+  order: 8
+  repeatable: 0
+  passengerCount: 10
+  timeLimit: 720
+  maxDifficulty: 5
+  maxConcurrent: 5
+  spawnInterval: {x: 14, y: 22}
+  typeWeights:
+  - type: 6
+    weight: 3
+  - type: 4
+    weight: 2
+  - type: 3
+    weight: 2
+  - type: 1
+    weight: 1
+  requiredAccuracy: 0.7
+  maxMissed: 0
+  salary: 7000
+  clearReward: 18000
+  requiredRank: 2
+  prerequisites:
+  - {fileID: 11400000, guid: 2dd283fb0cccb4e0a94cd5405e1bee70, type: 2}
+  - {fileID: 11400000, guid: bd07dd201fe31468cb158aeee868ef2d, type: 2}
+  requiredStaff: 
+  ruleSet: {fileID: 0}
+  airportName: 
+  destinationName: 
+  eventRate: 0.6
+  forcedEvents: 
+  useObjective: 0
+  objectiveCategory: 1
+  objectiveCount: 3
+  isCargo: 0
+  requiredFacility: 

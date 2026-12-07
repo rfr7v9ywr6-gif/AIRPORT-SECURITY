@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a09e6bf8a4cb6418784c2f222c9e61c8, type: 3}
+  m_Name: EventConfig
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.EventConfig
+  weights:
+  - type: 0
+    weight: 1
+  - type: 1
+    weight: 1.2
+  - type: 2
+    weight: 1
+  - type: 3
+    weight: 0.8
+  - type: 4
+    weight: 0.8
+  - type: 5
+    weight: 0.7
+  - type: 6
+    weight: 0.9
+  minGap: 45
+  firstDelay: 40
+  repairTime: 3
+  repairTimeWithRoom: 1.5
+  congestionPassengers: 2
+  troubleLimit: 45
+  troubleResolved: 15
+  troublePenalty: -40
+  suspiciousLimit: 60
+  suspiciousReported: 30
+  suspiciousPenalty: -50
+  auditCount: 3
+  auditBonus: 30
+  auditPenalty: -30
+  intelBonus: 50

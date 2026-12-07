@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d91415cc08ed46d6b1d4d4b23cce0a0, type: 3}
+  m_Name: m09_regular
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.MissionData
+  id: m09_regular
+  title: "\u901A\u5E38\u52E4\u52D9"
+  description: "\u3044\u3064\u3082\u306E\u52E4\u52D9\u3067\u3059\u3002\u4F55\u5EA6\u3067\u3082\u62C5\u5F53\u3067\u304D\u3001\u5831\u916C\u3092\u7A3C\u3052\u307E\u3059\u3002\u8377\u7269\u306E\u96E3\u3057\u3055\u306F\u30E9\u30F3\u30AF\u306B\u5FDC\u3058\u3066\u4E0A\u304C\u308A\u307E\u3059\u3002"
+  tier: 0
+  order: 4
+  repeatable: 1
+  passengerCount: 8
+  timeLimit: 0
+  maxDifficulty: 3
+  maxConcurrent: 4
+  spawnInterval: {x: 16, y: 26}
+  typeWeights: []
+  requiredAccuracy: 0.6
+  maxMissed: 2
+  salary: 3000
+  clearReward: 2000
+  requiredRank: 0
+  prerequisites:
+  - {fileID: 11400000, guid: e8910e79cf56f4d21b74e66b5cecb12e, type: 2}
+  requiredStaff: 
+  ruleSet: {fileID: 0}
+  airportName: 
+  destinationName: 
+  eventRate: 0.5
+  forcedEvents: 
+  useObjective: 0
+  objectiveCategory: 1
+  objectiveCount: 3
+  isCargo: 0
+  requiredFacility: 

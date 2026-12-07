@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 866007521849445718bc27b8558268dc, type: 3}
+  m_Name: documents
+  m_EditorClassIdentifier: AirportSecurity.Runtime::AirportSecurity.ItemData
+  id: documents
+  displayName: "\u66F8\u985E\u30D5\u30A1\u30A4\u30EB"
+  description: "\u4ED5\u4E8B\u306E\u66F8\u985E\u3002"
+  category: 0
+  defaultRule: 0
+  value: 0
+  undeclaredAction: 0
+  declaredAction: 0
+  shapes:
+  - type: 0
+    center: {x: 0, y: 0}
+    size: {x: 31, y: 23}
+    rotation: 0
+    material: 0
+    thickness: 0.7
+    rounded: 0
+    hollow: 0
+  brand: 
+  labelText: "\u66F8\u985E\u30D5\u30A1\u30A4\u30EB"
+  weight: 600
+  container: 0
